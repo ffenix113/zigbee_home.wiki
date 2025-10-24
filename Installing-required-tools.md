@@ -28,6 +28,7 @@ For installation from VSCode the steps are quite simple:
 * * Select latest version, or the one specified at the top of the page.
 
 Note: When selecting SDK version it may show that some (specifically latest) versions "are deprecated". Please ignore this message, it is not accurate.
+
 <img width="613" height="362" alt="Screenshot 2025-10-24 at 17 36 29" src="https://github.com/user-attachments/assets/94bb7196-2510-4038-831d-434ba7181d93" />
 
 ## Guide on nRF Connect docs
