@@ -12,7 +12,7 @@ Versions of those should be:
 ## Optional tools
 Optional tools may include tools required for flashing the board, but are skipped for now.
 
-If you have J-Link-enabled device, for example different DK boards, you also want to download and install J-Link drivers. Link is available [here](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/installation/install_ncs.html#install_prerequisites).
+If you have J-Link-enabled device, for example different DK boards, you also want to download and install J-Link drivers. Link is available [here](https://docs.nordicsemi.com/bundle/ncs-3.1.1/page/nrf/installation/install_ncs.html#install_prerequisites).
 
 # Setup
 
@@ -33,11 +33,11 @@ Note: When selecting SDK version it may show that some (specifically latest) ver
 
 ## Guide on nRF Connect docs
 
-For more extensive guide to install requirements, follow steps from [this document](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/installation/install_ncs.html). It provides installations steps from VSCode or command line. Please prefer installation via VSCode, as `nrfutil` may have issues installing Zigbee Add-On.
+For more extensive guide to install requirements, follow steps from [this document](https://docs.nordicsemi.com/bundle/ncs-3.1.1/page/nrf/installation/install_ncs.html). It provides installations steps from VSCode or command line. 
 
 On step #3: `Install the nRF Connect SDK code and toolchain` please install toolchain version mentioned on top of this document. For SDK - please use installation via Git url and follow steps from `Install SDK` [above](https://github.com/ffenix113/zigbee_home/wiki/_new#short-summary-for-installation-via-vscode)
 
 > Follow only steps up until, and including, SDK and toolchain installation. It is not necessary to follow subsequent steps, i.e. `Set up the command-line build environment` and `Alternative method: System-wide installation`.
 
 ## `nrfutil`
-It is also (strongly) suggested to install `nrfutil`([link](https://www.nordicsemi.com/Products/Development-tools/nRF-Util/Download)) for future features and easier automatic management of the SDK/toolchains by this project.
+It is also (**strongly**) suggested to install `nrfutil`([link](https://www.nordicsemi.com/Products/Development-tools/nRF-Util/Download)) for future features and easier automatic management of the SDK/toolchains by this project.
