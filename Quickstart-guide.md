@@ -9,8 +9,16 @@ For our purposes we will think of bootloader only as a helper application that e
 
 > In the future this guide will provide more details on flashing firmware that will preserve the existing bootloader on the board, but for simplicity reasons it will be omitted for now. 
 
-## Installing zigbee_home executable
-TBD
+## Installing build requirements
+Please follow [this guide](https://github.com/ffenix113/zigbee_home/wiki/Installing-required-tools).
+
+## Download zigbee_home executable
+Go to [latest release](https://github.com/ffenix113/zigbee_home/releases/latest) and download executable for your operating system.
+Rename the executable to `zigbee_home`.
+
+For Linux/macOS also make sure that it is executable by executing `chmod +x zigbee_home_<os>_<arch>`.
+
+Put the downloadded binary into your `PATH`, if you want it to be available from anywhere.
 
 ## Writing device configuration
 Device configuration will define what sensors the device will have and supplemental features it will expose.
