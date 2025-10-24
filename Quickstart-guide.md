@@ -16,7 +16,7 @@ Please follow [this guide](https://github.com/ffenix113/zigbee_home/wiki/Install
 Go to [latest release](https://github.com/ffenix113/zigbee_home/releases/latest) and download executable for your operating system.
 Rename the executable to `zigbee_home`.
 
-For Linux/macOS also make sure that it is executable by executing `chmod +x zigbee_home_<os>_<arch>`.
+For Linux/macOS also make sure that it is executable by executing `chmod +x zigbee_home`.
 
 Put the downloadded binary into your `PATH`, if you want it to be available from anywhere.
 
