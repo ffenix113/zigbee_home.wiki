@@ -40,4 +40,4 @@ On step #3: `Install the nRF Connect SDK code and toolchain` please install tool
 > Follow only steps up until, and including, SDK and toolchain installation. It is not necessary to follow subsequent steps, i.e. `Set up the command-line build environment` and `Alternative method: System-wide installation`.
 
 ## `nrfutil`
-It is also (strongly) suggested to install `nrfutil`([link](https://www.nordicsemi.com/Products/Development-tools/nRF-Util/Download)) for future features and easier management of the SDK/toolchains by this project.
+It is also (strongly) suggested to install `nrfutil`([link](https://www.nordicsemi.com/Products/Development-tools/nRF-Util/Download)) for future features and easier automatic management of the SDK/toolchains by this project.
