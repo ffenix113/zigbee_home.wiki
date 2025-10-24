@@ -37,7 +37,7 @@ For more extensive guide to install requirements, follow steps from [this docume
 
 On step #3: `Install the nRF Connect SDK code and toolchain` please install toolchain version mentioned on top of this document. For SDK - please use installation via Git url and follow steps from `Install SDK` [above](https://github.com/ffenix113/zigbee_home/wiki/_new#short-summary-for-installation-via-vscode)
 
-> Follow only steps up until SDK and toolchain installation. It is not necessary to follow subsequent steps, i.e. `Set up the command-line build environment` and `Alternative method: System-wide installation`.
+> Follow only steps up until, and including, SDK and toolchain installation. It is not necessary to follow subsequent steps, i.e. `Set up the command-line build environment` and `Alternative method: System-wide installation`.
 
 ## `nrfutil`
 It is also (strongly) suggested to install `nrfutil`([link](https://www.nordicsemi.com/Products/Development-tools/nRF-Util/Download)) for future features and easier management of the SDK/toolchains by this project.
