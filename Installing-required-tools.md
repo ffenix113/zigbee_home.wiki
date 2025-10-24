@@ -33,7 +33,7 @@ Note: When selecting SDK version it may show that some (specifically latest) ver
 
 ## Guide on nRF Connect docs
 
-For more extensive guide to install requirements, follow steps from [this document](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/installation/install_ncs.html). It provides installations steps from VSCode or command line. Both are equally good, so choose which would be easier for you.
+For more extensive guide to install requirements, follow steps from [this document](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/installation/install_ncs.html). It provides installations steps from VSCode or command line. Please prefer installation via VSCode, as `nrfutil` may have issues installing Zigbee Add-On.
 
 On step #3: `Install the nRF Connect SDK code and toolchain` please install toolchain version mentioned on top of this document. For SDK - please use installation via Git url and follow steps from `Install SDK` [above](https://github.com/ffenix113/zigbee_home/wiki/_new#short-summary-for-installation-via-vscode)
 
