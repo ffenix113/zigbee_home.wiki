@@ -26,7 +26,26 @@ Device configuration will define what sensors the device will have and supplemen
 Configuration guide can be found here(link TBD).
 
 ## Flashing the firmware
-TBD
+The flashing can be dependent on the bootloader that the board has. Probably most common bootloaders could be:
+* Adafruit UF2 nRF52
+* Bossac (Arduino series)
+* No bootloader
+* MCUBoot (do not know any boards that ship with MCUBoot)
+
+### Suggested flashing hardware
+If bootloader on the board is Adafruit UF2, Bossac or MCUBoot - you don't need any special hardware/programmer to flash the boards.
+Just build the firmware and flash it. It still may be necessary to put the board into bootloader mode.
+
+### Supporting OTA(over-the-air) updates
+While this project does not provide direct way of OTA updates - it is essential to have MCUBoot bootloader. 
+
+To install MCUBoot bootloader (which will be requirement in the future) you would require some programmer that can flash the board via SWD/J-TAG.
+
+Suggested low-cost programmers include:
+* ST-Link v2 / v3 - can be easily searched for and probably the cheapest.
+* [Raspberry Pi Debug probe](https://www.raspberrypi.com/products/debug-probe/)
+* Blue pill [converted](https://black-magic.org/hardware.html#blue-pill-black-pill-development-boards-with-stm32f1) to Black Magic Debug (but this also needs separate programmer)
+* Any other that supports CMIS-DAP interface.
 
 ## Adding to Zigbee2MQTT / ZHA
 After flashing the firmware, the device can be added to your Zigbee infrastructure following [this](https://github.com/ffenix113/zigbee_home/wiki/Adding-device-to-Zigbee2MQTT---ZHA-&-Home-Assistant) guide.
