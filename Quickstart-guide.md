@@ -43,7 +43,7 @@ To install MCUBoot bootloader (which will be requirement in the future) you woul
 
 Suggested low-cost programmers include:
 * ST-Link v2 / v3 - can be easily searched for and probably the cheapest.
-* [Raspberry Pi Debug probe](https://www.raspberrypi.com/products/debug-probe/)
+* [Raspberry Pi Debug probe](https://www.raspberrypi.com/products/debug-probe/) or [run debugprobe on Pi Pico / Pico 2](https://github.com/raspberrypi/debugprobe/releases/latest)
 * Blue pill [converted](https://black-magic.org/hardware.html#blue-pill-black-pill-development-boards-with-stm32f1) to Black Magic Debug (but this also needs separate programmer)
 * Any other that supports CMIS-DAP interface.
 
