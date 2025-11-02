@@ -52,7 +52,7 @@ Very common bootloader from [Adafruit](https://www.adafruit.com/) that is pre-in
 Bootloader for Arduino nRF52840 boards ([Nano 33 BLE Rev 2](https://store.arduino.cc/products/nano-33-ble-rev2-with-headers)). Functionality similar to Adafruit UF2 bootloader, which actually can be flashed to Nano 33 BLE Rev 2 board, if needed.
 
 ### MCUBOOT
-[Open bootloader](https://docs.mcuboot.com/) that, as far as I know, is not flashed by default to any boards. But it does provide some advanced features like configurability, over-the-air updates, signed/encrypted firmware, downgrade protection, etc. It is also supported by a host of RTOS'es for microcontrollers.
+[Open bootloader](https://docs.mcuboot.com/) that is used by default on Nordic Thingy:53, Thingy:91 (X). It provides some advanced features like configurability, over-the-air updates, signed/encrypted firmware, downgrade protection, etc. It is also supported by a host of RTOS'es for microcontrollers.
 
 For zigbee_home this bootloader is the most useful, as it can be used to do firmware updates over-the-air, which includes Zigbee OTA, or via Bluetooth. In the future it will be required (meaning previous bootloader must be overwritten) if user wants to have OTA updates on their devices.
 
