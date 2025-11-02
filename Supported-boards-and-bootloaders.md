@@ -17,7 +17,15 @@ Example of supported boards:
 ### Good starting boards
 There are no specific boards that are recommended. Choose what you have access to, or would be acceptable for you.
 
-But note the antena on the board, the antenta will impact reliability of the signal and possible distance to router/coordinator. Please note that for home use pretty much any solution should be good.
+* **nRF52840 Dongle** is good, low-cost, way to enter Zigbee/Matter(spoilers) world. It is simple, has built-in USB-A, user button, LEDs and rather cheap. Also has SWD pins on the castelated edges, which is convinient and means that it does not require awkward soldering for SWD.
+
+* **Arduino Nano 33 BLE Rev 2** is a European-built board, that is geared towards Arduino developmet, but can be used with other projects as well, for example Zephyr and MicroPython. Has reset button and RGB LED.
+
+* **Adafruit Feather nRF52840** and **Seeed Xiao BLE** are reasonable boards to start with as they are _very_ popular, use Adafruit nRF52 bootloader and have battery connectors & chargers.
+
+* ProMicro nRF52840 clones are by far the cheapest, but may be less reliable and they don't have any buttons, which means entering bootloader will require additional tools (like some tweezers or piece of wire), but otherwise should be okay.
+
+But note the antena on the board, it will impact reliability of the signal and possible distance to router/coordinator. Though for home use, pretty much any solution should be good enough.
 
 From best reception to worst:
 | Antena | Sample image |
@@ -26,13 +34,6 @@ From best reception to worst:
 | Ceramic antena | <img width="200" height="256" alt="image" src="https://github.com/user-attachments/assets/409ca390-324e-418c-a51b-4e54a909c85e" /> <br/>(notice blue chip at the bottom) |
 | Trace antena | <img width="384" height="180" alt="image" src="https://github.com/user-attachments/assets/f6f3131e-6717-4ee9-b2bc-f9b448b8e189" /> |
 
-* **nRF52840 Dongle** is good, low-cost, way to enter Zigbee/Matter(spoilers) world. It is simple, has built-in USB-A, user button, LEDs and rather cheap. Also has SWD pins on the castelated edges, which is convinient and means that it does not require awkward soldering for SWD.
-
-* **Arduino Nano 33 BLE Rev 2** is a European-built board
-
-* **Adafruit Feather nRF52840** and **Seeed Xiao BLE** are reasonable boards to start with as they are very popular, use Adafruit nRF52 bootloader and have battery connectors & chargers.
-
-* ProMicro nRF52840 clones are by far the cheapest, but may be less reliable and they don't have any buttons, which means entering bootloader will require additional tools (like some tweezers or piece of wire), but otherwise should be okay.
 
 ## Bootloader support
 
