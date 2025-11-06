@@ -3,9 +3,9 @@ Zigbee_home requires some external packages and configuration to be able to comp
 * nRF SDK with Zigbee Add-On
 * nRF Toolchain
 
-Versions of those should be:
-* nRF SDK with Zigbee Add-On: `1.2.1` or later
-* nRF Toolchain: `from 2.9.2 up to 3.1.1`
+Versions of those verified to work:
+* nRF SDK with Zigbee Add-On: `1.2.1`
+* nRF Toolchain: `2.9.2`
 
 > Other versions may, or may not work. But, it should be generally okay to use higher versions than specified here.
 
